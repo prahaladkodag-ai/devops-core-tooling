@@ -1,0 +1,19 @@
+# Environment secrets
+.env
+.env.*
+secrets.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Python build outputs
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Node build outputs
+node_modules/
