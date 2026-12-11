@@ -2,5 +2,5 @@ def main():
     print("devops-core-tooling started")
 
 
-if __prahlad__ == "__main__":
+if __name__ == "__main__":
     main()
